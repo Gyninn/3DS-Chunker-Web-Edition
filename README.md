@@ -2,7 +2,7 @@
 
 ## 🇬🇧 English
 
-This project is the web version of **3DS Chunker**, a tool created by **Anonymous941**. It is built on the original source code, written in Python and adapted to JavaScript so that it runs directly in your browser.
+This project is the web version of **3DS Chunker**, a tool created by [**Anonymous941**](https://github.com/Anonymous941). It is built on the original source code, written in Python and adapted to JavaScript so that it runs directly in your browser.
 
 It converts a **Minecraft New 3DS Edition** world into a **Java Edition 1.16.5** world (that version only). Blocks are converted one by one; those with no Java equivalent become netherite blocks.
 
@@ -19,7 +19,7 @@ This project is not affiliated with **Chunker**, the tool that converts worlds b
 
 ## 🇫🇷 Français
 
-Ce projet est la version web de **3DS Chunker**, un outil créé par **Anonymous941**. Il repose sur son code source, écrit à l’origine en Python puis adapté en JavaScript pour fonctionner directement dans un navigateur.
+Ce projet est la version web de **3DS Chunker**, un outil créé par [**Anonymous941**](https://github.com/Anonymous941). Il repose sur son code source, écrit à l’origine en Python puis adapté en JavaScript pour fonctionner directement dans un navigateur.
 
 Il convertit un monde **Minecraft New 3DS Edition** en monde **Java Edition 1.16.5** (cette version uniquement). Les blocs sont convertis un par un ; ceux qui n’ont pas d’équivalent en Java deviennent des blocs de netherite.
 
