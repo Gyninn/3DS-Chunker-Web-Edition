@@ -13,15 +13,16 @@ label,#log{display:block;background:var(--card);border:1px solid var(--line);bor
 input{max-width:100%}
 button{font:inherit;font-weight:600;background:var(--acc);color:var(--bg);border:0;border-radius:8px;padding:.7rem 1.2rem}
 #log{white-space:pre-wrap;overflow-wrap:anywhere}
-.lang{display:flex;gap:.5rem;justify-content:flex-end}.lang button{padding:.25rem;background:none;border:2px solid var(--line);border-radius:6px;line-height:0}.lang button[aria-pressed=true]{border-color:var(--acc)}.lang svg{width:2rem;height:1.35rem;display:block;border-radius:3px}
+.ver{margin-right:auto;align-self:center;opacity:.7;font-size:.85rem}footer{margin-top:2rem;text-align:center;opacity:.7;font-size:.85rem}.lang{display:flex;gap:.5rem;justify-content:flex-end}.lang button{padding:.25rem;background:none;border:2px solid var(--line);border-radius:6px;line-height:0}.lang button[aria-pressed=true]{border-color:var(--acc)}.lang svg{width:2rem;height:1.35rem;display:block;border-radius:3px}
 </style></head><body><main>
-<div class="lang"><button data-l="fr" aria-label="Français" title="Français"><svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></button><button data-l="en" aria-label="English" title="English"><svg viewBox="0 0 60 30"><clipPath id="t"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg></button></div>
+<div class="lang"><span class="ver">v-0.0.1</span><button data-l="fr" aria-label="Français" title="Français"><svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></button><button data-l="en" aria-label="English" title="English"><svg viewBox="0 0 60 30"><clipPath id="t"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg></button></div>
 <h1 data-i="h1"></h1>
 <p data-i="intro"></p>
 <label><span data-i="dir"></span><br><input type="file" id="dir" webkitdirectory></label>
 <label><span data-i="zip"></span><br><input type="file" id="zip" accept=".zip"></label>
 <div id="log" role="status"></div>
 <button id="save" data-i="save" hidden></button>
+<footer>© Gyninn</footer>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
