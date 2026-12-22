@@ -14,6 +14,12 @@ Here's the tool : [3DS Chunker Web Edition](https://gyninn.github.io/3DS-Chunker
 
 The project is still in its early days, so if you’d like to help improve it, you’re very welcome!
 
+> **Disclaimer**
+>
+> When you first enter the converted world, your character may spawn in the middle of the void. This is completely normal: the conversion isn’t perfect, and the converter only processes what already exists in the map. If that happens, simply move in one direction (flying, for example in Creative mode) until you reach a filled chunk, which will look like a floating island.
+
+## Note
+
 This project is not affiliated with **Chunker**, the tool that converts worlds between different Java and Bedrock versions.
 
 
@@ -30,5 +36,11 @@ Voici l'outil : [3DS Chunker Web Edition](https://gyninn.github.io/3DS-Chunker-W
 **Utilisation :** importez le dossier de votre monde, ou compressez-le en `.zip` et importez l’archive, puis attendez la fin de la conversion.
 
 Le projet n’en est qu’à ses débuts : si vous souhaitez contribuer à son amélioration, vous êtes les bienvenus !
+
+> **Avertissement**
+>
+> Il est possible qu’en arrivant dans le monde converti, votre personnage apparaisse au milieu du vide. C’est tout à fait normal : la conversion n’est pas parfaite, et le convertisseur ne traite que ce qui existe déjà dans la map. Dans ce cas, avancez simplement dans une direction (en volant, par exemple en mode créatif) jusqu’à trouver un chunk rempli, qui apparaîtra comme une île flottante.
+
+## Note
 
 Ce projet n’est pas affilié à **Chunker**, l’outil qui convertit les mondes entre différentes versions de Java et de Bedrock.
